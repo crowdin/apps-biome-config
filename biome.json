@@ -36,9 +36,24 @@
   },
   "linter": {
     "rules": {
+      "preset": "recommended",
       "style": {
         "useThrowOnlyError": "error"
       }
     }
-  }
+  },
+  "overrides": [
+    {
+      "includes": ["**/chart/templates/**"],
+      "linter": {
+        "enabled": false
+      },
+      "formatter": {
+        "enabled": false
+      },
+      "assist": {
+        "enabled": false
+      }
+    }
+  ]
 }
